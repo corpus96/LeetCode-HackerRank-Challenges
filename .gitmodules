@@ -1,0 +1,3 @@
+[submodule "BadPairsProject"]
+	path = BadPairsProject
+	url = https://github.com/corpus96/BadPairsProject.git
