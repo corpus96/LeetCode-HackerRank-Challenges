@@ -1,3 +1,6 @@
+//Go to the problem statement: https://www.hackerrank.com/challenges/array-left-rotation/problem?isFullScreen=true
+
+
 package main
 
 import (
